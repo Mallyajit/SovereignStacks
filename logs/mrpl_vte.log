@@ -1,0 +1,84 @@
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] MRPL Virtual Test Environment — Database Initialization
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Mode: SQLITE
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Database path: C:\Users\mally\Documents\Mallyajit Codes\Project4\test_mrpl_vte.db
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Reading schema from C:\Users\mally\Documents\Mallyajit Codes\Project4\database\schema.sql
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Converted PostgreSQL DDL → SQLite syntax
+[2026-08-28 18:57:07] [MRPL.DB.CONN        ] [INFO   ] [DB-ADAPTER] Opening SQLite connection → C:\Users\mally\Documents\Mallyajit Codes\Project4\test_mrpl_vte.db
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Schema created successfully
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Seeding asset hierarchy...
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Seeded 15 asset hierarchy nodes
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Seeding equipment metadata...
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Seeded 3 equipment metadata records
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Database initialization complete
+[2026-08-28 18:57:07] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] MRPL Virtual Test Environment — Database Initialization
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Mode: SQLITE
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Database path: C:\Users\mally\Documents\Mallyajit Codes\Project4\test_mrpl_vte.db
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Reading schema from C:\Users\mally\Documents\Mallyajit Codes\Project4\database\schema.sql
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Converted PostgreSQL DDL → SQLite syntax
+[2026-08-28 18:57:39] [MRPL.DB.CONN        ] [INFO   ] [DB-ADAPTER] Opening SQLite connection → C:\Users\mally\Documents\Mallyajit Codes\Project4\test_mrpl_vte.db
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Schema created successfully
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Seeding asset hierarchy...
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Seeded 15 asset hierarchy nodes
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] Seeding equipment metadata...
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Seeded 3 equipment metadata records
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] [DB-INIT] ✅ Database initialization complete
+[2026-08-28 18:57:39] [MRPL.DB.INIT        ] [INFO   ] ======================================================================
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [INFO   ] [DOC-REGISTRY] Found P&ID for P-1102A: CDU_PID_Sheet_14A.pdf page 3 (CDU-14)
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [WARNING] [DOC-REGISTRY] No P&ID document found for tag: NONEXISTENT-999
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [INFO   ] [DOC-REGISTRY] Found P&ID for P-1102A: CDU_PID_Sheet_14A.pdf page 3 (CDU-14)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Loading P&ID: CDU_PID_Sheet_14A.pdf page 3
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Running Qwen2-VL analysis on P-1102A... (MOCK)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] ✅ P&ID analysis complete for P-1102A: found 3 isolation valves, 2 safety devices
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [INFO   ] [DOC-REGISTRY] Found P&ID for H-201: VDU_PID_Sheet_15B.pdf page 7 (VDU-15)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Loading P&ID: VDU_PID_Sheet_15B.pdf page 7
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Running Qwen2-VL analysis on H-201... (MOCK)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] ✅ P&ID analysis complete for H-201: found 3 isolation valves, 3 safety devices
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [INFO   ] [DOC-REGISTRY] Found P&ID for K-301: CCR_PID_Sheet_16C.pdf page 2 (CCR-16)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Loading P&ID: CCR_PID_Sheet_16C.pdf page 2
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Running Qwen2-VL analysis on K-301... (MOCK)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] ✅ P&ID analysis complete for K-301: found 3 isolation valves, 4 safety devices
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] Fetching equipment metadata for P-1102A
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] ✅ Found metadata for P-1102A: class=centrifugal_pump
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] Querying telemetry: tag=NONEXISTENT-TAG, hours_back=1, sensor_type=ALL
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] ✅ Query returned 0 records for NONEXISTENT-TAG
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [ERROR  ] [TOOL] Unknown tool: 'nonexistent_tool'. Available tools: [query_historical_telemetry, query_latest_readings, query_equipment_metadata, trigger_vision_analysis, draft_work_order]
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Starting standalone pipeline for P-1102A
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Executing node: ingest_anomaly
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [INGEST] ⚠ ANOMALY DETECTED on P-1102A
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [INGEST]   Sensor:    vibration_mm_s
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [INGEST]   Value:     8.5
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [INGEST]   Threshold: high_warn = 7.0
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Executing node: query_telemetry
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] query_latest_readings called with: {'tag': 'P-1102A'}
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] Fetching latest readings for P-1102A
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] ✅ Got 4 latest sensor readings for P-1102A
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] query_historical_telemetry called with: {'tag': 'P-1102A', 'hours_back': 4, 'limit': 200}
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] Querying telemetry: tag=P-1102A, hours_back=4, sensor_type=ALL
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] ✅ Query returned 4 records for P-1102A
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] query_equipment_metadata called with: {'tag': 'P-1102A'}
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] Fetching equipment metadata for P-1102A
+[2026-08-28 18:57:40] [MRPL.MCP.DB         ] [INFO   ] [MCP-DB] ✅ Found metadata for P-1102A: class=centrifugal_pump
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Executing node: analyze_pid
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] trigger_vision_analysis called for: P-1102A
+[2026-08-28 18:57:40] [MRPL.REGISTRY       ] [INFO   ] [DOC-REGISTRY] Found P&ID for P-1102A: CDU_PID_Sheet_14A.pdf page 3 (CDU-14)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Loading P&ID: CDU_PID_Sheet_14A.pdf page 3
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] Running Qwen2-VL analysis on P-1102A... (MOCK)
+[2026-08-28 18:57:40] [MRPL.VISION         ] [INFO   ] [VISION-API] ✅ P&ID analysis complete for P-1102A: found 3 isolation valves, 2 safety devices
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] ✅ Vision analysis complete for P-1102A
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Executing node: root_cause_analysis
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [RCA] Root cause analysis complete for P-1102A: severity=HIGH
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] Executing node: request_approval
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [APPROVAL] Work order APPROVED for P-1102A
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] draft_work_order called for: P-1102A
+[2026-08-28 18:57:40] [MRPL.TOOLS          ] [INFO   ] [TOOL] ✅ Work Order WO-20260828-001 drafted for P-1102A
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [WORK-ORDER] Work Order WO-20260828-001 created for P-1102A
+[2026-08-28 18:57:40] [MRPL.GRAPH.NODES    ] [INFO   ] [REPORT] Final report generated for P-1102A. WO: WO-20260828-001
+[2026-08-28 18:57:40] [MRPL.GRAPH          ] [INFO   ] [GRAPH] ✅ Pipeline complete for P-1102A
+[2026-08-28 18:57:40] [MRPL.DB.CONN        ] [INFO   ] [DB-ADAPTER] SQLite connection closed

@@ -1,0 +1,25 @@
+# =============================================================================
+#  MRPL Sovereign AI Workbench — Python Dependencies
+# =============================================================================
+
+# --- Core Agent Framework ---
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# --- Data Validation & Schemas ---
+pydantic>=2.0
+
+# --- Database Drivers ---
+psycopg2-binary>=2.9       # PostgreSQL (production)
+aiosqlite>=0.20.0           # Async SQLite (VTE mode)
+
+# --- Async Runtime ---
+asyncio-compat>=0.1.0
+
+# --- Testing ---
+pytest>=8.0
+pytest-asyncio>=0.23.0
+
+# --- Utilities ---
+rich>=13.0                  # Pretty console output for monitoring
